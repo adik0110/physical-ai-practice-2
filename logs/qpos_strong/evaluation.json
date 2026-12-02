@@ -1,0 +1,88 @@
+{
+  "checkpoint": "logs/qpos_strong/model_999.pt",
+  "threshold_m": 0.05,
+  "successes": 0,
+  "episodes": [
+    {
+      "episode": 1,
+      "seed": 42,
+      "reward": 106.93380373716354,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.22826174401888763
+    },
+    {
+      "episode": 2,
+      "seed": 43,
+      "reward": 106.11097937822342,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.38690854634833727
+    },
+    {
+      "episode": 3,
+      "seed": 44,
+      "reward": 110.31548118591309,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.4247430018855591
+    },
+    {
+      "episode": 4,
+      "seed": 45,
+      "reward": 109.3084728717804,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.37331723900119584
+    },
+    {
+      "episode": 5,
+      "seed": 46,
+      "reward": 101.26312220096588,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.3968711759768037
+    },
+    {
+      "episode": 6,
+      "seed": 47,
+      "reward": 108.09801661968231,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.2983377931736004
+    },
+    {
+      "episode": 7,
+      "seed": 48,
+      "reward": 105.11961668729782,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.3632558537222485
+    },
+    {
+      "episode": 8,
+      "seed": 49,
+      "reward": 108.64161294698715,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.4356445953108154
+    },
+    {
+      "episode": 9,
+      "seed": 50,
+      "reward": 113.22916001081467,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.38867219208180126
+    },
+    {
+      "episode": 10,
+      "seed": 51,
+      "reward": 100.78284215927124,
+      "grasped": false,
+      "success": false,
+      "final_distance_m": 0.38355630078603314
+    }
+  ],
+  "video_error": null
+}

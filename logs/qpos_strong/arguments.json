@@ -1,0 +1,14 @@
+{
+  "exp_name": "qpos_strong",
+  "num_envs": 4096,
+  "max_iters": 1000,
+  "device": "cuda:0",
+  "resume": null,
+  "save_interval": 50,
+  "seed": 1,
+  "gripper_box": null,
+  "box_target": null,
+  "no_floor_collision": null,
+  "robot_target_qpos": 30.0,
+  "learning_rate": null
+}

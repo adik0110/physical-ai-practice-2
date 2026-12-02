@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "source": "practice2_baseline.zip",
+    "sha256": "f5f49ca70483c153749dff8bb0bd6d2c5fa44d1d69214df9971a65baf23ce34b"
+  },
+  "max_iters_500": {
+    "source": "practice2_max_iters_500.zip",
+    "sha256": "36dfd06ffc69e34ee65a0d40629ddcbf140173c8613d1b67214f546e6c5023b8"
+  },
+  "box_target_strong": {
+    "source": "practice2_box_target_strong.zip",
+    "sha256": "b9e1723498926e810cfd0477389936caee6f8241f89fdd3ec18a2aad1c423e30"
+  },
+  "qpos_strong": {
+    "source": "practice2_qpos_strong.zip",
+    "sha256": "74de271ab55a5ce052838d387ccbf136f236d2dc128818d90048a017f6e069d8"
+  },
+  "box_target_weak": {
+    "source": "practice2_box_target_weak.zip",
+    "sha256": "784548c2b2aeb1381b14d3f1d234d2861764972150513d3c6579977c352973fc"
+  }
+}

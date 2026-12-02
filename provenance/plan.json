@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-12-02T08:54:37.031999+00:00",
+  "experiments": [
+    {
+      "name": "baseline",
+      "overrides": {},
+      "change": "—"
+    },
+    {
+      "name": "max_iters_500",
+      "overrides": {
+        "max_iters": 500
+      },
+      "change": "—"
+    },
+    {
+      "name": "box_target_strong",
+      "overrides": {
+        "box_target": 40.0
+      },
+      "change": "env_cfg.reward_config.scales.box_target = 40.0"
+    },
+    {
+      "name": "qpos_strong",
+      "overrides": {
+        "robot_target_qpos": 30.0
+      },
+      "change": "env_cfg.reward_config.scales.robot_target_qpos = 30.0"
+    },
+    {
+      "name": "box_target_weak",
+      "overrides": {
+        "box_target": 4.0
+      },
+      "change": "env_cfg.reward_config.scales.box_target = 4.0"
+    }
+  ],
+  "hypothesis": "Если уменьшить box_target с 8.0 до 4.0, то ожидается снижение\nфинального mean_reward и SR относительно baseline, поскольку доставка куба\nбудет приносить меньшую награду относительно подхода к кубу и сохранения позы.\nПроверка по mean_reward: значение строго ниже baseline; по SR: успешных\nэпизодов меньше, чем у baseline, при одинаковых seed 42–51. Равенство SR\nне подтверждает ожидаемое снижение. Снижение mean_reward само по себе\nне доказывает ухудшения поведения: изменилась функция награды.\nОдин seed обучения и 10 эпизодов дают предварительный, а не статистически\nнадёжный вывод. Остальные параметры совпадают с baseline."
+}

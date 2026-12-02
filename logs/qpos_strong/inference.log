@@ -1,0 +1,97 @@
+Device -- cuda:0
+Key device -- {CudaDevice(id=0)}
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+/usr/local/lib/python3.13/dist-packages/jax/_src/interpreters/xla.py:119: RuntimeWarning: overflow encountered in cast
+  return np.asarray(x, dtypes.canonicalize_dtype(x.dtype))
+{"episode": 1, "seed": 42, "reward": 106.93380373716354, "grasped": false, "success": false, "final_distance_m": 0.22826174401888763}
+
+  0%|          | 0/20 [00:00<?, ?it/s]
+  5%|▌         | 1/20 [00:01<00:37,  1.96s/it]
+ 10%|█         | 2/20 [00:02<00:20,  1.16s/it]
+ 15%|█▌        | 3/20 [00:03<00:15,  1.10it/s]
+ 20%|██        | 4/20 [00:03<00:12,  1.26it/s]
+ 25%|██▌       | 5/20 [00:04<00:10,  1.39it/s]
+ 30%|███       | 6/20 [00:04<00:09,  1.47it/s]
+ 35%|███▌      | 7/20 [00:05<00:08,  1.53it/s]
+ 40%|████      | 8/20 [00:06<00:07,  1.57it/s]
+ 45%|████▌     | 9/20 [00:06<00:06,  1.60it/s]
+ 50%|█████     | 10/20 [00:07<00:06,  1.62it/s]
+ 55%|█████▌    | 11/20 [00:07<00:05,  1.63it/s]
+ 60%|██████    | 12/20 [00:08<00:04,  1.66it/s]
+ 65%|██████▌   | 13/20 [00:09<00:04,  1.66it/s]
+ 70%|███████   | 14/20 [00:09<00:03,  1.67it/s]
+ 75%|███████▌  | 15/20 [00:10<00:03,  1.43it/s]
+ 80%|████████  | 16/20 [00:11<00:03,  1.25it/s]
+ 85%|████████▌ | 17/20 [00:12<00:02,  1.17it/s]
+ 90%|█████████ | 18/20 [00:13<00:01,  1.21it/s]
+ 95%|█████████▌| 19/20 [00:14<00:00,  1.32it/s]
+100%|██████████| 20/20 [00:14<00:00,  1.40it/s]
+100%|██████████| 20/20 [00:14<00:00,  1.36it/s]
+WARNING:imageio_ffmpeg:IMAGEIO FFMPEG_WRITER WARNING: input image is not divisible by macro_block_size=16, resizing from (480, 360) to (480, 368) to ensure video compatibility with most codecs and players. To prevent resizing, make your input image divisible by the macro_block_size or set the macro_block_size to 1 (risking incompatibility).
+/usr/lib/python3.13/subprocess.py:1922: RuntimeWarning: os.fork() was called. os.fork() is incompatible with multithreaded code, and JAX is multithreaded, so this will likely lead to a deadlock.
+  self.pid = _fork_exec(
+
+  0%|          | 0/18 [00:00<?, ?it/s]
+  6%|▌         | 1/18 [00:00<00:12,  1.39it/s]
+ 11%|█         | 2/18 [00:01<00:10,  1.55it/s]
+ 17%|█▋        | 3/18 [00:01<00:09,  1.58it/s]
+ 22%|██▏       | 4/18 [00:02<00:08,  1.60it/s]
+ 28%|██▊       | 5/18 [00:03<00:07,  1.63it/s]
+ 33%|███▎      | 6/18 [00:03<00:07,  1.63it/s]
+ 39%|███▉      | 7/18 [00:04<00:06,  1.64it/s]
+ 44%|████▍     | 8/18 [00:04<00:06,  1.64it/s]
+ 50%|█████     | 9/18 [00:05<00:05,  1.65it/s]
+ 56%|█████▌    | 10/18 [00:06<00:04,  1.62it/s]
+ 61%|██████    | 11/18 [00:06<00:04,  1.62it/s]
+ 67%|██████▋   | 12/18 [00:07<00:03,  1.58it/s]
+ 72%|███████▏  | 13/18 [00:08<00:03,  1.40it/s]
+ 78%|███████▊  | 14/18 [00:09<00:03,  1.31it/s]
+ 83%|████████▎ | 15/18 [00:10<00:02,  1.19it/s]
+ 89%|████████▉ | 16/18 [00:11<00:01,  1.13it/s]
+ 94%|█████████▍| 17/18 [00:12<00:00,  1.09it/s]
+100%|██████████| 18/18 [00:13<00:00,  1.06it/s]
+100%|██████████| 18/18 [00:13<00:00,  1.35it/s]
+{"episode": 2, "seed": 43, "reward": 106.11097937822342, "grasped": false, "success": false, "final_distance_m": 0.38690854634833727}
+{"episode": 3, "seed": 44, "reward": 110.31548118591309, "grasped": false, "success": false, "final_distance_m": 0.4247430018855591}
+{"episode": 4, "seed": 45, "reward": 109.3084728717804, "grasped": false, "success": false, "final_distance_m": 0.37331723900119584}
+{"episode": 5, "seed": 46, "reward": 101.26312220096588, "grasped": false, "success": false, "final_distance_m": 0.3968711759768037}
+{"episode": 6, "seed": 47, "reward": 108.09801661968231, "grasped": false, "success": false, "final_distance_m": 0.2983377931736004}
+{"episode": 7, "seed": 48, "reward": 105.11961668729782, "grasped": false, "success": false, "final_distance_m": 0.3632558537222485}
+{"episode": 8, "seed": 49, "reward": 108.64161294698715, "grasped": false, "success": false, "final_distance_m": 0.4356445953108154}
+{"episode": 9, "seed": 50, "reward": 113.22916001081467, "grasped": false, "success": false, "final_distance_m": 0.38867219208180126}
+{"episode": 10, "seed": 51, "reward": 100.78284215927124, "grasped": false, "success": false, "final_distance_m": 0.38355630078603314}
+SR: 0/10

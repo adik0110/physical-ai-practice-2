@@ -1,0 +1,14 @@
+{
+  "exp_name": "box_target_strong",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "device": "cuda:0",
+  "resume": null,
+  "save_interval": 50,
+  "seed": 1,
+  "gripper_box": null,
+  "box_target": 40.0,
+  "no_floor_collision": null,
+  "robot_target_qpos": null,
+  "learning_rate": null
+}
